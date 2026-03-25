@@ -1,0 +1,25 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid rgb(221, 221, 221);
+}
+
+th {
+  cursor: pointer;
+}
+
+.active {
+  color: rgb(74, 144, 226);
+  font-weight: bold;
+}
+
+tr:hover {
+  background-color: rgb(245, 245, 245);
+}

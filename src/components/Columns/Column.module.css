@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  font-weight: 600;
+  color: rgb(15, 23, 42);
+  font: 1em sans-serif;
+}
+
+.column {
+  margin-top: 70px;
+  margin-right: 20px;
+  margin-left: 20px;
+  padding: 12px;
+  background-color: rgb(241, 245, 249);
+  border: 1px solid rgb(226, 232, 240);
+  height: 700px;
+  width: 800px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  border-radius: 10px;
+}
+
+.tasksSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.active {
+  background-color: rgb(224, 242, 254);
+  border: 2px dashed rgb(56, 189, 248);
+}
+
+.addTaskContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 8px;
+  height: 150px;
+  width: 90%;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.192);
+  border: 1px dashed rgb(86, 89, 94);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: large;
+  color: rgba(160, 152, 152, 0.856);
+  cursor: pointer;
+}
+
+.addBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25px;
+  width: 25px;
+  font-size: 15px;
+  cursor: pointer;
+}

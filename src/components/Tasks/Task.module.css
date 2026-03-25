@@ -1,0 +1,120 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+}
+.task {
+  margin: 8px;
+  height: 150px;
+  width: 90%;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(226, 232, 240);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+  cursor: grab;
+}
+
+.task:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.task:active {
+  cursor: grabbing;
+}
+
+.low {
+  border-left: 5px solid rgb(76, 175, 80);
+}
+
+.medium {
+  border-left: 5px solid rgb(255, 217, 0);
+}
+
+.high {
+  border-left: 5px solid rgb(244, 124, 54);
+}
+
+.critical {
+  border-left: 5px solid rgb(244, 67, 54);
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  width: 320px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.deleteBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25px;
+  width: 30px;
+  font-size: 20px;
+}
+
+.formCard input,
+.formCard select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid rgb(204, 204, 204);
+  font-size: 14px;
+  outline: none;
+}
+
+.formActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.formActions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.formActions button:first-child {
+  background-color: rgb(76, 175, 80);
+  color: white;
+}
+
+.formActions button:last-child {
+  background-color: rgb(199, 49, 49);
+  color: white;
+}
+
+.editBtn {
+  margin-top: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  background-color: rgba(141, 157, 209, 0.89);
+  color: white;
+}
